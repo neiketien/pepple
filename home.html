@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Michael Pepple | Front-end Developer</title>
+  <meta name="author" content="Michael Pepple">
+  <meta name="description" content="Portfolio of Michael Pepple, a web and software developer specializing in JavaScript, Flutter and React. Discover projects focused on clean, efficient and user-centered digital experiences.">
+  <meta name="keywords" content="web developer, software developer, portfolio, react, flutter, javascript, node.js">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16x16.png">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://cdnjs.cloudflare.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Cardo:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" media="print" onload="this.media='all'">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet" media="print" onload="this.media='all'">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
+</head>
+
+<body class="starter-page-page">
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+      
+      <!-- Logo with Terminal Prompt -->
+      <a href="index.html" class="logo d-flex align-items-center">
+        <span class="terminal-prompt">&gt;</span>
+        <span class="logo-wrapper">
+            <span id="animated-logo-text" class="clean-logo"></span>
+        </span>
+      </a>
+  
+      <!-- Centered Navigation -->
+      <nav id="desktop-navmenu" class="desktop-navmenu d-none d-lg-block centered-nav">
+        <ul>
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#my-expertise">My Expertise</a></li>
+          <li><a href="#my-work">My Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+  
+      <!-- Right Controls: Hamburger Only (Toggle Removed) -->
+      <div class="header-controls d-flex align-items-center">
+        
+        <!-- Mobile Nav Menu (Slide out) -->
+        <nav id="navmenu" class="navmenu d-lg-none">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#my-expertise">My Expertise</a></li>
+            <li><a href="#my-work">My Work</a></li>
+            <li><a href="#contact">Contact Me</a></li>
+          </ul>
+        </nav>
+
+        <label class="hamburger mobile-nav-toggle d-lg-none">
+          <input type="checkbox" />
+          <svg viewBox="0 0 32 32">
+            <path class="line line-top-bottom" d="M27 10 13 10C10.8 10 9 8.2 9 6 9 3.5 10.8 2 13 2 15.2 2 17 3.8 17 6L17 26C17 28.2 18.8 30 21 30 23.2 30 25 28.2 25 26 25 23.8 23.2 22 21 22L7 22"></path>
+            <path class="line" d="M7 16 27 16"></path>
+          </svg>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section id="home" class="hero-cinematic">
+      <div class="container-fluid h-100">
+        <div class="row h-100 align-items-center position-relative">
+          <div class="col-lg-5 offset-lg-1 hero-text-content">
+            <div class="identity-block">
+              <h1 class="hero-name">Michael<br><span>Pepple.</span></h1>
+              <div class="role-wrapper">
+                <!--<div class="vertical-line"></div>-->
+                <div class="role-text">I am a web and software developer with experience building websites and applications using <span class="typed" data-typed-items="JavaScript, Flutter, React, Next.JS, React Native, Node.js"></span>. I focus on creating clean, efficient and user-centered digital experiences.
+                </div>
+              </div>
+            </div>
+            
+            <div class="hero-cta mt-5">
+               <a href="#contact" class="btn-outlined">Let’s Talk</a>
+               <a href="#" class="btn-outlined">Download CV</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTENT SECTIONS (White Background) -->
+    <!-- (Your existing My Work, Skills, Resume, Contact sections go here unchanged, 
+         but they will inherit the white background variables from CSS) -->
+         
+    <!-- Example: My Work -->
+    <section id="my-work" class="my-work section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>My Work</h2>
+        <p>A selection of projects I've built</p>
+      </div>
+      <!-- ... Rest of your project items ... -->
+      <div class="container" data-aos="fade-up">
+        <!-- Add your project items here as they were in the original file -->
+        <p class="text-center text-muted">Scroll down to see content on white background...</p>
+      </div>
+    </section>
+    
+    <!-- ... Rest of sections (Skills, Resume, Contact) ... -->
+
+  </main>
+
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="copyright text-center ">
+        <p><span>Loosely designed in Figma and coded in Visual Studio Code.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- PEPPLE PRELOADER -->
+  <div id="preloader">
+    <div class="loader-container">
+      <svg height="0" width="0" viewBox="0 0 64 64" class="absolute">
+        <defs xmlns="http://www.w3.org/2000/svg">
+          <linearGradient gradientUnits="userSpaceOnUse" y2="2" x2="0" y1="62" x1="0" id="g1"><stop stop-color="#22C55E"></stop><stop stop-color="#16A34A" offset="1"></stop></linearGradient>
+          <linearGradient gradientUnits="userSpaceOnUse" y2="0" x2="0" y1="64" x1="0" id="g2"><stop stop-color="#4ADE80"></stop><stop stop-color="#22C55E" offset="1"></stop><animateTransform repeatCount="indefinite" keySplines=".42,0,.58,1;.42,0,.58,1;.42,0,.58,1;.42,0,.58,1;.42,0,.58,1;.42,0,.58,1;.42,0,.58,1;.42,0,.58,1" keyTimes="0; 0.125; 0.25; 0.375; 0.5; 0.625; 0.75; 0.875; 1" dur="32s" values="0 32 32;-270 32 32;-270 32 32;-540 32 32;-540 32 32;-810 32 32;-810 32 32;-1080 32 32;-1080 32 32" type="rotate" attributeName="gradientTransform"></animateTransform></linearGradient>
+          <linearGradient gradientUnits="userSpaceOnUse" y2="2" x2="0" y1="62" x1="0" id="g3"><stop stop-color="#16A34A"></stop><stop stop-color="#15803D" offset="1"></stop></linearGradient>
+          <linearGradient gradientUnits="userSpaceOnUse" y2="2" x2="0" y1="62" x1="0" id="g4"><stop stop-color="#34D399"></stop><stop stop-color="#10B981" offset="1"></stop></linearGradient>
+          <linearGradient gradientUnits="userSpaceOnUse" y2="2" x2="0" y1="62" x1="0" id="g5"><stop stop-color="#6EE7B7"></stop><stop stop-color="#34D399" offset="1"></stop></linearGradient>
+          <linearGradient gradientUnits="userSpaceOnUse" y2="2" x2="0" y1="62" x1="0" id="g6"><stop stop-color="#22C55E"></stop><stop stop-color="#16A34A" offset="1"></stop></linearGradient>
+          <linearGradient gradientUnits="userSpaceOnUse" y2="2" x2="0" y1="62" x1="0" id="g1o"><stop stop-color="#86EFAC" stop-opacity="0.6"></stop><stop stop-color="#4ADE80" stop-opacity="0.6" offset="1"></stop></linearGradient>
+          <linearGradient gradientUnits="userSpaceOnUse" y2="0" x2="0" y1="64" x1="0" id="g2o"><stop stop-color="#BBF7D0" stop-opacity="0.6"></stop><stop stop-color="#86EFAC" stop-opacity="0.6" offset="1"></stop><animateTransform repeatCount="indefinite" keySplines=".42,0,.58,1;.42,0,.58,1;.42,0,.58,1;.42,0,.58,1;.42,0,.58,1;.42,0,.58,1;.42,0,.58,1;.42,0,.58,1" keyTimes="0; 0.125; 0.25; 0.375; 0.5; 0.625; 0.75; 0.875; 1" dur="20s" values="0 32 32;-270 32 32;-270 32 32;-540 32 32;-540 32 32;-810 32 32;-810 32 32;-1080 32 32;-1080 32 32" type="rotate" attributeName="gradientTransform"></animateTransform></linearGradient>
+          <linearGradient gradientUnits="userSpaceOnUse" y2="2" x2="0" y1="62" x1="0" id="g3o"><stop stop-color="#4ADE80" stop-opacity="0.6"></stop><stop stop-color="#22C55E" stop-opacity="0.6" offset="1"></stop></linearGradient>
+          <linearGradient gradientUnits="userSpaceOnUse" y2="2" x2="0" y1="62" x1="0" id="g4o"><stop stop-color="#86EFAC" stop-opacity="0.6"></stop><stop stop-color="#6EE7B7" stop-opacity="0.6" offset="1"></stop></linearGradient>
+          <linearGradient gradientUnits="userSpaceOnUse" y2="2" x2="0" y1="62" x1="0" id="g5o"><stop stop-color="#BBF7D0" stop-opacity="0.6"></stop><stop stop-color="#86EFAC" stop-opacity="0.6" offset="1"></stop></linearGradient>
+          <linearGradient gradientUnits="userSpaceOnUse" y2="2" x2="0" y1="62" x1="0" id="g6o"><stop stop-color="#86EFAC" stop-opacity="0.6"></stop><stop stop-color="#4ADE80" stop-opacity="0.6" offset="1"></stop></linearGradient>
+        </defs>
+      </svg>
+      <div class="loader outline">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" height="64" width="64" class="inline-block"><path stroke-linejoin="round" stroke-linecap="round" stroke-width="8" stroke="url(#g1o)" d="M 8,60 V 4 H 40 Q 56,4 56,20 Q 56,36 40,36 H 8" class="dash" pathLength="360"></path></svg><div class="w-2"></div><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" height="64" width="64" class="inline-block"><path stroke-linejoin="round" stroke-linecap="round" stroke-width="8" stroke="url(#g2o)" d="M 56,4 H 8 V 60 H 56 M 8,32 H 48" class="dash" pathLength="360"></path></svg><div class="w-2"></div><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" height="64" width="64" class="inline-block"><path stroke-linejoin="round" stroke-linecap="round" stroke-width="8" stroke="url(#g3o)" d="M 8,60 V 4 H 40 Q 56,4 56,20 Q 56,36 40,36 H 8" class="dash" pathLength="360"></path></svg><div class="w-2"></div><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" height="64" width="64" class="inline-block"><path stroke-linejoin="round" stroke-linecap="round" stroke-width="8" stroke="url(#g4o)" d="M 8,60 V 4 H 40 Q 56,4 56,20 Q 56,36 40,36 H 8" class="dash" pathLength="360"></path></svg><div class="w-2"></div><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" height="64" width="64" class="inline-block"><path stroke-linejoin="round" stroke-linecap="round" stroke-width="8" stroke="url(#g5o)" d="M 8,4 V 60 H 56" class="dash" pathLength="360"></path></svg><div class="w-2"></div><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" height="64" width="64" class="inline-block"><path stroke-linejoin="round" stroke-linecap="round" stroke-width="8" stroke="url(#g6o)" d="M 56,4 H 8 V 60 H 56 M 8,32 H 48" class="dash" pathLength="360"></path></svg>
+      </div>
+      <div class="loader fill">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" height="64" width="64" class="inline-block"><path stroke-linejoin="round" stroke-linecap="round" stroke-width="8" stroke="url(#g1)" d="M 8,60 V 4 H 40 Q 56,4 56,20 Q 56,36 40,36 H 8" class="dash" pathLength="360"></path></svg><div class="w-2"></div><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" height="64" width="64" class="inline-block"><path stroke-linejoin="round" stroke-linecap="round" stroke-width="8" stroke="url(#g2)" d="M 56,4 H 8 V 60 H 56 M 8,32 H 48" class="dash" pathLength="360"></path></svg><div class="w-2"></div><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" height="64" width="64" class="inline-block"><path stroke-linejoin="round" stroke-linecap="round" stroke-width="8" stroke="url(#g3)" d="M 8,60 V 4 H 40 Q 56,4 56,20 Q 56,36 40,36 H 8" class="dash" pathLength="360"></path></svg><div class="w-2"></div><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" height="64" width="64" class="inline-block"><path stroke-linejoin="round" stroke-linecap="round" stroke-width="8" stroke="url(#g4)" d="M 8,60 V 4 H 40 Q 56,4 56,20 Q 56,36 40,36 H 8" class="dash" pathLength="360"></path></svg><div class="w-2"></div><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" height="64" width="64" class="inline-block"><path stroke-linejoin="round" stroke-linecap="round" stroke-width="8" stroke="url(#g5)" d="M 8,4 V 60 H 56" class="dash" pathLength="360"></path></svg><div class="w-2"></div><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" height="64" width="64" class="inline-block"><path stroke-linejoin="round" stroke-linecap="round" stroke-width="8" stroke="url(#g6)" d="M 56,4 H 8 V 60 H 56 M 8,32 H 48" class="dash" pathLength="360"></path></svg>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/js/script.js"></script>
+
+</body>
+</html>
